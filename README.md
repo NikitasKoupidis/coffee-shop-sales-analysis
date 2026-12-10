@@ -1,5 +1,7 @@
 # Coffee Shop Sales Analysis | Excel
 
+![Coffee Shop Sales Dashboard](images/dashboard.png)
+
 ## Project Overview
 
 This project explores six months of coffee shop sales data using Microsoft Excel. The main objective is to analyze sales performance, 
